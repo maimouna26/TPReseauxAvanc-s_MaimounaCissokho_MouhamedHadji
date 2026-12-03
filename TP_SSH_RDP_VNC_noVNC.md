@@ -430,7 +430,6 @@ Sur la machine serveur, j'ai mis le système à jour avec la commande suivante :
 sudo apt update && sudo apt upgrade -y
 ```
 
-*[Capture d'écran à insérer : mise à jour du système dans le terminal de la VM Kali]*
 
 ### 1.2 Installation du serveur VNC
 
